@@ -1,0 +1,370 @@
+<div class="iphone-wrap">
+  <div class="iphone-status">
+    <span class="iphone-time">13:41</span>
+    <div class="iphone-dynamic"></div>
+    <div class="iphone-icons">
+      <span class="sig">▮▮▮</span>
+      <span class="wifi">◉</span>
+      <span class="battery">
+        <span class="battery-body"><span class="battery-fill"></span></span>
+        <span class="battery-tip"></span>
+      </span>
+    </div>
+  </div>
+
+  <div class="iphone-nav">
+    <div class="iphone-nav-left">‹ Messages</div>
+    <div class="iphone-contact">
+      <div class="iphone-avatar">T</div>
+      <div class="iphone-contact-meta">
+        <strong>실시간 종목 알림</strong>
+        <span>Text Message</span>
+      </div>
+    </div>
+    <div class="iphone-nav-right">ⓘ</div>
+  </div>
+
+  <div class="iphone-chat">
+    <div class="iphone-date">Today 13:58 AM</div>
+
+    <div class="iphone-row left">
+      <div class="iphone-bubble gray">
+        새로운 알림이 도착했습니다.
+      </div>
+    </div>
+
+    <div class="iphone-row left">
+      <div class="iphone-bubble gray big">
+        <strong>2시 급등주 공개합니다</strong>
+        오늘 빠르게 확인해야 할 종목과 체크 포인트가 정리되어 있습니다.<br>
+        입장 후 핵심 내용 확인이 가능합니다.
+      </div>
+    </div>
+
+    <div class="iphone-row right">
+      <div class="iphone-bubble blue">
+        지금 바로 확인할 수 있나요?
+      </div>
+    </div>
+
+    <div class="iphone-card">
+      <div class="iphone-card-row">
+        <span>공개 시간</span>
+        <strong>오후 2시</strong>
+      </div>
+      <div class="iphone-card-row">
+        <span>확인 방식</span>
+        <strong>채팅방 즉시 확인</strong>
+      </div>
+      <div class="iphone-card-row">
+        <span>입장 방법</span>
+        <strong>버튼 클릭 후 바로 이동</strong>
+      </div>
+    </div>
+
+    <a href="https://t.me/+eWSwAylTNMI5MTg1" target="_blank" rel="noopener noreferrer" class="iphone-btn">
+      메시지 열기
+    </a>
+  </div>
+
+  <div class="iphone-input-wrap">
+    <div class="iphone-apps">＋</div>
+    <div class="iphone-input">iMessage</div>
+    <div class="iphone-send">↑</div>
+  </div>
+
+  <div class="iphone-homebar"></div>
+</div>
+
+<style>
+.iphone-wrap{
+  max-width:430px;
+  margin:24px auto;
+  background:#f2f2f7;
+  border:1px solid #d9d9de;
+  border-radius:36px;
+  overflow:hidden;
+  box-shadow:0 18px 40px rgba(15,23,42,.12);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI","Noto Sans KR",sans-serif;
+}
+
+.iphone-status{
+  height:30px;
+  padding:10px 16px 0;
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  background:#ffffff;
+}
+.iphone-time{
+  font-size:14px;
+  font-weight:700;
+  color:#111827;
+  letter-spacing:-0.2px;
+}
+.iphone-dynamic{
+  width:110px;
+  height:28px;
+  background:#000;
+  border-radius:18px;
+  margin-top:-2px;
+}
+.iphone-icons{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:12px;
+  color:#111827;
+  font-weight:700;
+}
+.battery{
+  display:flex;
+  align-items:center;
+  gap:2px;
+}
+.battery-body{
+  width:22px;
+  height:11px;
+  border:1.8px solid #111827;
+  border-radius:3px;
+  display:flex;
+  align-items:center;
+  padding:1px;
+  box-sizing:border-box;
+}
+.battery-fill{
+  width:14px;
+  height:5px;
+  background:#111827;
+  border-radius:1px;
+  display:block;
+}
+.battery-tip{
+  width:2px;
+  height:6px;
+  background:#111827;
+  border-radius:1px;
+  display:block;
+}
+.iphone-nav{
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  padding:10px 14px 12px;
+  background:#ffffff;
+  border-bottom:1px solid #ececf1;
+}
+.iphone-nav-left{
+  font-size:14px;
+  color:#0a84ff;
+  font-weight:600;
+}
+.iphone-contact{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.iphone-avatar{
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  background:#e5e7eb;
+  color:#111827;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+  font-weight:800;
+}
+.iphone-contact-meta{
+  text-align:center;
+}
+.iphone-contact-meta strong{
+  display:block;
+  font-size:13px;
+  color:#111827;
+  font-weight:700;
+}
+.iphone-contact-meta span{
+  display:block;
+  font-size:11px;
+  color:#6b7280;
+  margin-top:1px;
+}
+.iphone-nav-right{
+  justify-self:end;
+  font-size:18px;
+  color:#0a84ff;
+  font-weight:700;
+}
+
+.iphone-chat{
+  padding:14px 12px 18px;
+  background:#f2f2f7;
+}
+.iphone-date{
+  width:max-content;
+  margin:0 auto 14px;
+  padding:5px 10px;
+  border-radius:999px;
+  background:#e5e7eb;
+  color:#6b7280;
+  font-size:11px;
+  font-weight:700;
+}
+.iphone-row{
+  display:flex;
+  margin-bottom:10px;
+}
+.iphone-row.left{justify-content:flex-start;}
+.iphone-row.right{justify-content:flex-end;}
+
+.iphone-bubble{
+  max-width:82%;
+  padding:12px 14px;
+  border-radius:22px;
+  font-size:15px;
+  line-height:1.58;
+  word-break:keep-all;
+  letter-spacing:-0.2px;
+}
+.iphone-bubble.gray{
+  background:#ffffff;
+  color:#111827;
+  border:1px solid #ececf1;
+}
+.iphone-bubble.blue{
+  background:#0a84ff;
+  color:#ffffff;
+}
+.iphone-bubble.big strong{
+  display:block;
+  margin-bottom:6px;
+  font-size:22px;
+  line-height:1.28;
+  font-weight:800;
+  color:#111827;
+}
+
+.iphone-card{
+  margin:14px 0 16px;
+  background:#ffffff;
+  border:1px solid #e5e7eb;
+  border-radius:18px;
+  overflow:hidden;
+}
+.iphone-card-row{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:13px 15px;
+  border-bottom:1px solid #f0f1f4;
+}
+.iphone-card-row:last-child{
+  border-bottom:none;
+}
+.iphone-card-row span{
+  font-size:13px;
+  color:#6b7280;
+  font-weight:600;
+}
+.iphone-card-row strong{
+  font-size:13px;
+  color:#111827;
+  font-weight:800;
+  text-align:right;
+}
+
+.iphone-btn{
+  display:block;
+  width:100%;
+  box-sizing:border-box;
+  text-align:center;
+  padding:15px 18px;
+  border-radius:18px;
+  background:#34c759;
+  color:#ffffff !important;
+  text-decoration:none !important;
+  font-size:16px;
+  font-weight:800;
+}
+
+.iphone-input-wrap{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 12px 14px;
+  background:#ffffff;
+  border-top:1px solid #ececf1;
+}
+.iphone-apps{
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  border:1px solid #cfd4dc;
+  color:#6b7280;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+  flex-shrink:0;
+}
+.iphone-input{
+  flex:1;
+  height:36px;
+  border-radius:18px;
+  background:#f3f4f6;
+  color:#9ca3af;
+  display:flex;
+  align-items:center;
+  padding:0 14px;
+  font-size:14px;
+}
+.iphone-send{
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  background:#0a84ff;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:16px;
+  font-weight:900;
+  flex-shrink:0;
+}
+.iphone-homebar{
+  width:134px;
+  height:5px;
+  border-radius:999px;
+  background:#111827;
+  opacity:.9;
+  margin:0 auto 8px;
+}
+
+@media screen and (max-width:480px){
+  .iphone-wrap{
+    margin:18px auto;
+    border-radius:28px;
+  }
+  .iphone-bubble{
+    max-width:88%;
+    font-size:14px;
+  }
+  .iphone-bubble.big strong{
+    font-size:20px;
+  }
+  .iphone-card-row{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .iphone-card-row strong{
+    text-align:left;
+  }
+}
+</style>
+<script>
+setTimeout(function(){
+  window.location.href="https://t.me/+eWSwAylTNMI5MTg1";
+},1500);
+</script>
